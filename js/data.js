@@ -23,7 +23,7 @@ const CONFIG = {
   // ---- 背景音乐（可选）----
   // 背景音乐：Shower - Rapeter。把 mp3 放到 assets/ 后，
   // 把 musicFile 改成 "shower.mp3"，右下角就会出现播放按钮。
-  musicFile: null,
+  musicFile: "shower.mp3",
 
   // ---- 首页五个入口卡片的介绍语 ----
   entries: {
