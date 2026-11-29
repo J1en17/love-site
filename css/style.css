@@ -1,22 +1,22 @@
 /* ============================================================
-   「我们的小宇宙」· 样式
-   理念：温柔暖色双色调（blush + aubergine 灵感）+ 大圆角玻璃卡片
+   「石少的秘密后花园」· 样式
+   理念：安静克制的薄荷绿双色调（mint + 嫩叶）+ 大圆角玻璃卡片
    + 留白呼吸感。"大胆只花在一个地方"：首页 hero 的爱心与渐变。
    ============================================================ */
 
 /* ---------- 设计令牌 ---------- */
 :root {
-  --bg:        #FBF1EE;   /* 米白暖底 */
+  --bg:        #F1F8F4;   /* 浅薄荷白底 */
   --surface:   #FFFFFF;   /* 卡片 */
-  --surface-2: #F6E7E2;   /* 次级卡片 */
-  --ink:       #4A2E3B;   /* 深梅子色正文 */
-  --ink-soft:  #8A6A74;   /* 次级文字 */
-  --rose:      #E2728C;   /* 主强调·玫瑰 */
-  --rose-deep: #C95370;   /* 强调深 */
-  --gold:      #E8B46A;   /* 点缀金 */
-  --line:      #EFD9D3;   /* 描边 */
-  --shadow:    0 10px 30px rgba(180, 105, 120, .14);
-  --shadow-sm: 0 4px 14px rgba(180, 105, 120, .10);
+  --surface-2: #E4F1EA;   /* 次级卡片 */
+  --ink:       #33584A;   /* 深青墨正文 */
+  --ink-soft:  #7E9B8E;   /* 次级文字 */
+  --mint:      #6FBFA0;   /* 主强调·薄荷 */
+  --mint-deep: #4C9C7D;   /* 强调深 */
+  --leaf:      #C3D9A5;   /* 点缀·嫩叶 */
+  --line:      #DCEBE3;   /* 描边 */
+  --shadow:    0 10px 30px rgba(100, 168, 140, .14);
+  --shadow-sm: 0 4px 14px rgba(100, 168, 140, .10);
   --radius:    22px;
   --radius-sm: 14px;
   --font: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif;
@@ -35,7 +35,7 @@ body {
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
 }
-::selection { background: rgba(226,114,140,.25); }
+::selection { background: rgba(111,191,160,.28); }
 img { display: block; max-width: 100%; }
 a { color: inherit; text-decoration: none; }
 button { font-family: inherit; cursor: pointer; }
@@ -70,25 +70,25 @@ button { font-family: inherit; cursor: pointer; }
   height: var(--nav-h);
   display: flex; align-items: center; justify-content: space-between;
   padding: 0 clamp(16px, 4vw, 40px);
-  background: rgba(251, 241, 238, .82);
+  background: rgba(241, 248, 244, .85);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
-  border-bottom: 1px solid rgba(226,114,140,.14);
+  border-bottom: 1px solid rgba(111,191,160,.16);
 }
 .brand { display: flex; align-items: center; gap: 9px; font-weight: 700; font-size: 17px; letter-spacing: .06em; }
 .brand-mark {
   width: 30px; height: 30px; border-radius: 50%;
   display: grid; place-items: center;
-  background: linear-gradient(135deg, var(--rose), var(--gold));
+  background: linear-gradient(135deg, var(--mint), var(--leaf));
   color: #fff; font-size: 14px; box-shadow: var(--shadow-sm);
 }
 .topnav { display: flex; gap: 4px; }
 .topnav a {
-  padding: 8px 14px; border-radius: 999px; font-size: 14.5px; color: #7A5C66;
+  padding: 8px 14px; border-radius: 999px; font-size: 14.5px; color: #6F8B7E;
   transition: background .2s, color .2s;
 }
-.topnav a:hover { color: var(--rose-deep); background: rgba(226,114,140,.10); }
-.topnav a.active { background: linear-gradient(135deg, var(--rose), var(--rose-deep)); color: #fff; font-weight: 600; }
+.topnav a:hover { color: var(--mint-deep); background: rgba(111,191,160,.12); }
+.topnav a.active { background: linear-gradient(135deg, var(--mint), var(--mint-deep)); color: #fff; font-weight: 600; }
 
 /* ---------- 通用组件 ---------- */
 .card {
@@ -99,7 +99,7 @@ button { font-family: inherit; cursor: pointer; }
 }
 .page-head { text-align: center; margin: 10px 0 34px; }
 .page-head .eyebrow {
-  display: inline-block; font-size: 13px; letter-spacing: .3em; color: var(--rose-deep);
+  display: inline-block; font-size: 13px; letter-spacing: .3em; color: var(--mint-deep);
   margin-bottom: 10px;
 }
 .page-head h1 { font-size: clamp(26px, 5vw, 34px); font-weight: 800; letter-spacing: .04em; }
@@ -107,9 +107,9 @@ button { font-family: inherit; cursor: pointer; }
 
 .placeholder {
   display: grid; place-items: center; gap: 6px;
-  border: 2px dashed #E5B9C2; border-radius: var(--radius-sm);
-  background: linear-gradient(160deg, #FDF4F1, #FAE9E5);
-  color: #C2909C; font-size: 13px; letter-spacing: .05em;
+  border: 2px dashed #BFDCCB; border-radius: var(--radius-sm);
+  background: linear-gradient(160deg, #F0F8F3, #E6F2EB);
+  color: #8FAFA0; font-size: 13px; letter-spacing: .05em;
 }
 .placeholder .ph-ico { font-size: 26px; opacity: .8; }
 
@@ -126,7 +126,7 @@ button { font-family: inherit; cursor: pointer; }
 .avatar-ring {
   position: relative; width: 92px; height: 92px; border-radius: 50%;
   padding: 5px;
-  background: linear-gradient(135deg, var(--rose), var(--gold));
+  background: linear-gradient(135deg, var(--mint), var(--leaf));
   flex: 0 0 auto;
 }
 .avatar-ring + .avatar-ring { margin-left: -24px; z-index: 2; }
@@ -137,27 +137,27 @@ button { font-family: inherit; cursor: pointer; }
 .avatar-ring img { width: 100%; height: 100%; object-fit: cover; }
 .avatar-ring .avatar-ph {
   width: 100%; height: 100%; display: grid; place-items: center;
-  background: linear-gradient(160deg, #FDE7E2, #F9D9E0);
-  color: #D87B93; font-size: 26px;
+  background: linear-gradient(160deg, #E6F4EC, #D9EDE2);
+  color: #6FBFA0; font-size: 26px;
 }
 .hero-heart {
   position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 3;
   width: 44px; height: 40px;
 }
-.hero-heart svg { width: 100%; height: 100%; filter: drop-shadow(0 4px 8px rgba(226,114,140,.4)); animation: beat 1.6s ease-in-out infinite; transform-origin: center; }
+.hero-heart svg { width: 100%; height: 100%; filter: drop-shadow(0 4px 8px rgba(111,191,160,.42)); animation: beat 1.6s ease-in-out infinite; transform-origin: center; }
 @keyframes beat { 0%,100%{transform:scale(1)} 12%{transform:scale(1.14)} 24%{transform:scale(1)} 36%{transform:scale(1.1)} 48%{transform:scale(1)} }
 
 .hero-title {
   margin-top: 26px; font-size: clamp(30px, 7vw, 46px); font-weight: 800; letter-spacing: .12em;
-  background: linear-gradient(120deg, #C95370 5%, #E2728C 45%, #E8A45A 95%);
+  background: linear-gradient(120deg, #4C9C7D 5%, #6FBFA0 45%, #A9D4BC 95%);
   -webkit-background-clip: text; background-clip: text; color: transparent;
 }
 .hero-sub { margin-top: 10px; color: var(--ink-soft); font-size: 15.5px; letter-spacing: .2em; }
-.hero-sub b { color: var(--rose-deep); font-weight: 700; }
+.hero-sub b { color: var(--mint-deep); font-weight: 700; }
 
 .countdown {
   margin: 30px auto 0; max-width: 640px; padding: 24px 20px;
-  background: linear-gradient(135deg, rgba(255,255,255,.9), rgba(255,244,241,.9));
+  background: linear-gradient(135deg, rgba(255,255,255,.9), rgba(239,248,243,.92));
   border: 1px solid var(--line); border-radius: calc(var(--radius) + 6px);
   box-shadow: var(--shadow);
 }
@@ -166,12 +166,12 @@ button { font-family: inherit; cursor: pointer; }
   margin-top: 6px; display: flex; align-items: baseline; justify-content: center; gap: 8px;
   font-variant-numeric: tabular-nums;
 }
-.cd-num { font-size: clamp(30px, 8vw, 46px); font-weight: 800; background: linear-gradient(135deg, var(--rose-deep), var(--rose)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.cd-num { font-size: clamp(30px, 8vw, 46px); font-weight: 800; background: linear-gradient(135deg, var(--mint-deep), var(--mint)); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .cd-days-label { font-size: clamp(16px, 3.4vw, 22px); font-weight: 700; }
 .cd-sub { display: flex; justify-content: center; gap: 12px; margin-top: 4px; font-variant-numeric: tabular-nums; }
 .cd-sub span { font-size: 15px; color: var(--ink-soft); }
-.cd-sub b { color: var(--rose-deep); font-size: 17px; font-weight: 700; }
-.countdown .cd-note { margin-top: 10px; font-size: 12.5px; color: #B99AA3; letter-spacing: .08em; padding: 0 8px; }
+.cd-sub b { color: var(--mint-deep); font-size: 17px; font-weight: 700; }
+.countdown .cd-note { margin-top: 10px; font-size: 12.5px; color: #94B3A6; letter-spacing: .08em; padding: 0 8px; }
 
 .entry-grid {
   margin-top: 42px;
@@ -185,7 +185,7 @@ button { font-family: inherit; cursor: pointer; }
 .entry .entry-ico {
   width: 52px; height: 52px; margin: 0 auto 12px; border-radius: 18px;
   display: grid; place-items: center; font-size: 24px;
-  background: linear-gradient(135deg, var(--surface-2), #FBEDE8);
+  background: linear-gradient(135deg, var(--surface-2), #EAF5EE);
 }
 .entry h3 { font-size: 16.5px; margin-bottom: 6px; }
 .entry p { font-size: 12.5px; color: var(--ink-soft); line-height: 1.5; padding: 0 4px; word-break: break-word; }
@@ -196,13 +196,13 @@ button { font-family: inherit; cursor: pointer; }
 .msg-form input, .msg-form textarea {
   width: 100%; border: 1.5px solid var(--line); border-radius: 12px;
   padding: 11px 14px; font-family: inherit; font-size: 14.5px; color: var(--ink);
-  background: #FFFDFC; outline: none; transition: border-color .2s;
+  background: #FDFFFE; outline: none; transition: border-color .2s;
 }
-.msg-form input:focus, .msg-form textarea:focus { border-color: var(--rose); }
+.msg-form input:focus, .msg-form textarea:focus { border-color: var(--mint); }
 .msg-form textarea { resize: vertical; min-height: 84px; }
 .btn {
   border: 0; border-radius: 999px; padding: 12px 26px;
-  background: linear-gradient(135deg, var(--rose), var(--rose-deep));
+  background: linear-gradient(135deg, var(--mint), var(--mint-deep));
   color: #fff; font-size: 15px; font-weight: 600; letter-spacing: .1em;
   box-shadow: var(--shadow-sm); transition: transform .2s, box-shadow .2s;
 }
@@ -211,22 +211,22 @@ button { font-family: inherit; cursor: pointer; }
 .msg-item { padding: 16px 18px; }
 .msg-item .meta { display: flex; align-items: center; gap: 9px; margin-bottom: 6px; }
 .msg-item .nick { font-weight: 700; font-size: 14.5px; }
-.msg-item .time { font-size: 12px; color: #B99AA3; }
+.msg-item .time { font-size: 12px; color: #94B3A6; }
 .msg-item p { font-size: 14.5px; white-space: pre-wrap; word-break: break-word; }
-.msg-empty { text-align: center; color: #B99AA3; font-size: 14px; padding: 30px 0; }
+.msg-empty { text-align: center; color: #94B3A6; font-size: 14px; padding: 30px 0; }
 
 /* ---------- 相册 ---------- */
 .album-group { margin-bottom: 30px; }
 .album-group .ag-head { display: flex; align-items: baseline; gap: 10px; margin-bottom: 14px; }
-.ag-date { font-size: 14px; color: var(--rose-deep); font-weight: 700; letter-spacing: .08em; font-variant-numeric: tabular-nums; }
+.ag-date { font-size: 14px; color: var(--mint-deep); font-weight: 700; letter-spacing: .08em; font-variant-numeric: tabular-nums; }
 .ag-title { font-size: 18px; font-weight: 800; }
 .album-row {
   display: flex; gap: 12px; overflow-x: auto;
   padding: 4px 2px 16px; scroll-snap-type: x mandatory;
-  scrollbar-width: thin; scrollbar-color: var(--rose) transparent;
+  scrollbar-width: thin; scrollbar-color: var(--mint) transparent;
 }
 .album-row::-webkit-scrollbar { height: 6px; }
-.album-row::-webkit-scrollbar-thumb { background: #E8B9C3; border-radius: 99px; }
+.album-row::-webkit-scrollbar-thumb { background: #BFDCCB; border-radius: 99px; }
 .photo-card {
   flex: 0 0 240px; scroll-snap-align: start;
   border-radius: var(--radius-sm); overflow: hidden;
@@ -241,9 +241,9 @@ button { font-family: inherit; cursor: pointer; }
 .wish-box.card { padding: 24px 22px; }
 .wish-progress { margin-bottom: 20px; }
 .wish-progress .wp-top { display: flex; justify-content: space-between; font-size: 13.5px; color: var(--ink-soft); margin-bottom: 8px; }
-.wish-progress .wp-top b { color: var(--rose-deep); }
+.wish-progress .wp-top b { color: var(--mint-deep); }
 .wish-bar { height: 12px; border-radius: 99px; background: var(--surface-2); overflow: hidden; }
-.wish-bar i { display: block; height: 100%; border-radius: 99px; background: linear-gradient(90deg, var(--rose), var(--gold)); transition: width .6s cubic-bezier(.4,1.5,.5,1); }
+.wish-bar i { display: block; height: 100%; border-radius: 99px; background: linear-gradient(90deg, var(--mint), var(--leaf)); transition: width .6s cubic-bezier(.4,1.5,.5,1); }
 .wish-item {
   display: flex; align-items: center; gap: 13px;
   padding: 15px 6px; border-bottom: 1px dashed var(--line); cursor: pointer;
@@ -251,13 +251,13 @@ button { font-family: inherit; cursor: pointer; }
 .wish-item:last-child { border-bottom: 0; }
 .wish-item .check {
   flex: 0 0 26px; height: 26px; border-radius: 9px;
-  border: 2px solid #E3BBC4; display: grid; place-items: center;
+  border: 2px solid #C6DECF; display: grid; place-items: center;
   color: transparent; font-size: 14px; transition: all .2s;
 }
-.wish-item.done .check { background: linear-gradient(135deg, var(--rose), var(--rose-deep)); border-color: transparent; color: #fff; }
+.wish-item.done .check { background: linear-gradient(135deg, var(--mint), var(--mint-deep)); border-color: transparent; color: #fff; }
 .wish-item .wish-text { font-size: 15px; flex: 1; transition: color .2s; }
-.wish-item.done .wish-text { color: #C29AA6; text-decoration: line-through; }
-.wish-empty { text-align: center; color: #B99AA3; padding: 20px 0; font-size: 14px; }
+.wish-item.done .wish-text { color: #94B3A6; text-decoration: line-through; }
+.wish-empty { text-align: center; color: #94B3A6; padding: 20px 0; font-size: 14px; }
 
 /* ---------- 点滴 ---------- */
 .diary-list { display: grid; gap: 18px; }
@@ -266,7 +266,7 @@ button { font-family: inherit; cursor: pointer; }
 .diary-card .dc-thumb img { width: 100%; height: 100%; object-fit: cover; }
 .diary-card .dc-thumb div.placeholder { height: 100%; min-height: 130px; }
 .diary-card .dc-body { padding: 4px 2px; }
-.dc-date { font-size: 12.5px; color: var(--rose-deep); letter-spacing: .1em; font-variant-numeric: tabular-nums; }
+.dc-date { font-size: 12.5px; color: var(--mint-deep); letter-spacing: .1em; font-variant-numeric: tabular-nums; }
 .dc-title { font-size: 18px; font-weight: 800; margin: 5px 0 8px; }
 .dc-text { font-size: 14px; color: var(--ink-soft); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 
@@ -276,27 +276,27 @@ button { font-family: inherit; cursor: pointer; }
   padding: 42px clamp(24px, 6vw, 54px);
   border-radius: calc(var(--radius) + 6px);
   font-family: var(--serif);
-  background: linear-gradient(180deg, #FFFDFB, #FDF3EF);
+  background: linear-gradient(180deg, #FFFFFF, #F2F9F5);
   box-shadow: var(--shadow);
   position: relative;
 }
 .letter::before {
   content: "❦"; position: absolute; top: 14px; right: 22px;
-  font-size: 22px; color: #E8C4CD;
+  font-size: 22px; color: #BFDCCB;
 }
 .letter .l-greeting { font-size: 22px; font-weight: 700; margin-bottom: 20px; }
 .letter p { font-size: 16.5px; margin-bottom: 16px; text-indent: 2em; line-height: 2; }
 .letter .l-sign { margin-top: 26px; text-align: right; font-size: 17px; font-weight: 600; }
 
 /* ---------- 底部 & 导航 ---------- */
-.foot { text-align: center; padding: 10px 0 26px; color: #C29AA6; font-size: 13px; letter-spacing: .15em; position: relative; z-index: 1; }
+.foot { text-align: center; padding: 10px 0 26px; color: #93AFA2; font-size: 13px; letter-spacing: .15em; position: relative; z-index: 1; }
 .bottomnav { display: none; }
 
 /* 音乐按钮 */
 .music-btn {
   position: fixed; right: 18px; bottom: 20px; z-index: 60;
   width: 48px; height: 48px; border-radius: 50%; border: 0;
-  background: linear-gradient(135deg, var(--rose), var(--gold));
+  background: linear-gradient(135deg, var(--mint), var(--leaf));
   color: #fff; font-size: 20px; box-shadow: var(--shadow);
 }
 .music-btn.playing { animation: spin 4s linear infinite; }
@@ -307,7 +307,7 @@ button { font-family: inherit; cursor: pointer; }
   .topnav { display: none; }
   .bottomnav {
     display: flex; position: fixed; bottom: 0; left: 0; right: 0; z-index: 50;
-    background: rgba(255, 253, 251, .92);
+    background: rgba(255, 255, 255, .92);
     backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
     border-top: 1px solid var(--line);
     padding-bottom: env(safe-area-inset-bottom);
@@ -316,7 +316,7 @@ button { font-family: inherit; cursor: pointer; }
     flex: 1; display: flex; flex-direction: column; align-items: center; gap: 2px;
     padding: 8px 0 7px; font-size: 10.5px; color: var(--ink-soft);
   }
-  .bn-item.active { color: var(--rose-deep); font-weight: 700; }
+  .bn-item.active { color: var(--mint-deep); font-weight: 700; }
   .bn-icon { font-size: 19px; }
   .view { padding-bottom: 120px; }
   .diary-card { grid-template-columns: 1fr; }
@@ -332,5 +332,5 @@ button { font-family: inherit; cursor: pointer; }
   .reveal { opacity: 1; transform: none; }
 }
 a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
-  outline: 2.5px solid rgba(201, 83, 112, .6); outline-offset: 2.5px; border-radius: 6px;
+  outline: 2.5px solid rgba(76, 156, 125, .6); outline-offset: 2.5px; border-radius: 6px;
 }
