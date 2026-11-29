@@ -1,5 +1,5 @@
 /* ============================================================
-   「我们的小宇宙」· 应用脚本
+   「石少的秘密后花园」· 应用脚本
    hash 路由 + 各视图渲染 + 倒计时 + 留言/清单本地存储
    ============================================================ */
 (() => {
@@ -28,8 +28,9 @@
 
   const fmtDate = (iso) => {
     if (!iso) return "—";
+    // 支持 YYYY-MM-DD 与 YYYY-MM（相册组日期可只写年月）
     const [y, m, d] = iso.split("-");
-    return `${y} 年 ${Number(m)} 月 ${Number(d)} 日`;
+    return d ? `${y} 年 ${Number(m)} 月 ${Number(d)} 日` : `${y} 年 ${Number(m)} 月`;
   };
 
   /* ---------------- 倒计时 ---------------- */
@@ -73,7 +74,7 @@
   function makePetals() {
     const wrap = $(".petals");
     if (!wrap || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const glyphs = ["🌸", "💗", "🌸", "💞", "🌸", "✨"];
+    const glyphs = ["🌸", "🍃", "💚", "🌿", "🌼", "✨"];
     const n = 12;
     for (let i = 0; i < n; i++) {
       const p = document.createElement("span");
@@ -147,7 +148,7 @@
 
     message() {
       const msgs = getMsgs().slice().reverse().slice(0, 50);
-      document.title = "留言板 · 我们的小宇宙";
+      document.title = "留言板 · 石少的秘密后花园";
       return `
       <div class="page-head reveal">
         <span class="eyebrow">MESSAGE</span>
@@ -174,7 +175,7 @@
 
     album() {
       const groups = C.albums || [];
-      document.title = "相册 · 我们的小宇宙";
+      document.title = "相册 · 石少的秘密后花园";
       return `
       <div class="page-head reveal">
         <span class="eyebrow">ALBUM</span>
@@ -204,7 +205,7 @@
       const items = getWishes();
       const done = items.filter((i) => i.done).length;
       const pct = items.length ? Math.round((done / items.length) * 100) : 0;
-      document.title = "清单 · 我们的小宇宙";
+      document.title = "清单 · 石少的秘密后花园";
       return `
       <div class="page-head reveal">
         <span class="eyebrow">WISHLIST</span>
@@ -228,7 +229,7 @@
 
     diary() {
       const items = C.diaries || [];
-      document.title = "点滴 · 我们的小宇宙";
+      document.title = "点滴 · 石少的秘密后花园";
       return `
       <div class="page-head reveal">
         <span class="eyebrow">DIARY</span>
@@ -253,7 +254,7 @@
     about() {
       const L = C.letter || {};
       const paras = L.paragraphs || [];
-      document.title = "关于我们 · 我们的小宇宙";
+      document.title = "关于我们 · 石少的秘密后花园";
       return `
       <div class="page-head reveal">
         <span class="eyebrow">FOR YOU</span>
